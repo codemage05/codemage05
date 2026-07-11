@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 I’m Riaz, a 2nd-year CSE student interested in AI/ML and data-driven technologies.<br><br>I’m currently learning and building projects using Python, while exploring machine learning concepts and real-world datasets. I’ve also started contributing to open-source projects to gain practical experience and collaborate with the community.<br><br>Always curious to learn, improve, and build impactful solutions.
+👋 I’m Riaz, a 3nd-year CSE student interested in AI/ML and data-driven technologies.<br><br>I’m currently learning and building projects using Python, while exploring machine learning concepts and real-world datasets. I’ve also started contributing to open-source projects to gain practical experience and collaborate with the community.<br><br>Always curious to learn, improve, and build impactful solutions.
 
 
 ## 🌐 Socials:
