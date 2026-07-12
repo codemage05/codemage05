@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm a Computer Science student who likes taking ML ideas from "does this even work" to a working demo. Most of my projects live at the intersection of **NLP, computer vision, and applied ML** — sentiment classifiers, permission-risk analyzers, match predictors — and I'm currently pushing into **retrieval-augmented generation and multi-agent systems**.
+I'm a second-year Computer Science student who likes taking ML ideas from "does this even work" to a working demo. Most of my projects live at the intersection of **NLP, computer vision, and applied ML** — sentiment classifiers, permission-risk analyzers, match predictors — and I'm currently pushing into **retrieval-augmented generation and multi-agent systems**.
 
 <div align="center">
 
@@ -72,36 +72,53 @@ I'm a Computer Science student who likes taking ML ideas from "does this even wo
 
 ## 🚀 Featured work
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/codemage05/Sentiment-Analysis-of-Movie-Reviews-using-SVM">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=codemage05&repo=Sentiment-Analysis-of-Movie-Reviews-using-SVM&theme=dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=c9d1d9" width="48%" />
-</a>
-<a href="https://github.com/codemage05/Android-App-Permission-Analyzer_">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=codemage05&repo=Android-App-Permission-Analyzer_&theme=dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=c9d1d9" width="48%" />
-</a>
+**[🎬 Movie Review Sentiment Analysis](https://github.com/codemage05/Sentiment-Analysis-of-Movie-Reviews-using-SVM)**
+<br/><br/>
+SVM-based sentiment classifier trained on the IMDB dataset — 88.2% accuracy through careful text preprocessing and feature engineering.
+<br/><br/>
+![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-<a href="https://github.com/codemage05/Premier-league-win-prediction">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=codemage05&repo=Premier-league-win-prediction&theme=dark&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=c9d1d9" width="48%" />
-</a>
+**[🔐 Android Permission Analyzer](https://github.com/codemage05/Android-App-Permission-Analyzer_)**
+<br/><br/>
+Hackathon build that scans Android app permissions and uses the Gemini API to flag risky combinations in plain English.
+<br/><br/>
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
-<table width="48%">
-<tr><td>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[⚽ Premier League Match Predictor](https://github.com/codemage05/Premier-league-win-prediction)**
+<br/><br/>
+My first end-to-end ML project — predicts match outcomes with a Logistic Regression model, full pipeline from raw data to prediction.
+<br/><br/>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
 
 **🔍 Production-Grade RAG System** `🚧 in progress`
 <br/><br/>
-A production-style Retrieval-Augmented Generation system built with Dockerized microservices — PostgreSQL and OpenSearch for storage/retrieval, FastAPI for serving, Airflow for pipeline orchestration, and Ollama for local LLM inference.
+A production-style Retrieval-Augmented Generation system with Dockerized microservices — PostgreSQL & OpenSearch for retrieval, FastAPI for serving, Airflow for orchestration, Ollama for local inference.
 <br/><br/>
-`Docker` `PostgreSQL` `OpenSearch` `FastAPI` `Airflow` `Ollama`
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
-</td></tr>
+</td>
+</tr>
 </table>
-
-</div>
-
-<sub align="center">88.2% accuracy on IMDB sentiment classification &nbsp;•&nbsp; hackathon-built Android security tool &nbsp;•&nbsp; first end-to-end ML deployment &nbsp;•&nbsp; now going full production-stack with RAG</sub>
 
 <br/><br/>
 
