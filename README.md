@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm a second-year Computer Science student who likes taking ML ideas from "does this even work" to a working demo. Most of my projects live at the intersection of **NLP, computer vision, and applied ML** — sentiment classifiers, permission-risk analyzers, match predictors — and I'm currently pushing into **retrieval-augmented generation and multi-agent systems**.
+I'm a Computer Science student who likes taking ML ideas from "does this even work" to a working demo. Most of my projects live at the intersection of **NLP, computer vision, and applied ML** — sentiment classifiers, permission-risk analyzers, match predictors — and I'm currently pushing into **retrieval-augmented generation and multi-agent systems**.
 
 <div align="center">
 
