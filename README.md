@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:6366F1,70:8B5CF6,100:0d1117&height=200&section=header&text=Hey,%20I'm%20Riyaz%20👋&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20Engineer%20in%20the%20making&descAlignY=58&descSize=18&descColor=d1d5db&animation=fadeIn" />
 
 <a href="https://readme-typing-svg.herokuapp.com">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&height=40&lines=Turning+data+into+decisions;Building+with+PyTorch+%26+LangChain;2nd-year+CS+%40+Geethanjali+CET;Open+to+ML%2FAI+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&height=40&lines=Turning+data+into+decisions;Building+with+PyTorch+%26+LangChain;CS+%40+Geethanjali+CET;Open+to+ML%2FAI+internships" alt="Typing SVG" />
 </a>
 
 </div>
