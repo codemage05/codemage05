@@ -1,6 +1,6 @@
 # Riyaz Dudekula
 
-I study Computer Science (AI/ML) at Geethanjali College of Engineering and Technology in Hyderabad. I graduate in 2028 and I'm looking for an AI/ML engineering internship.
+I study Computer Science and Engineering at Geethanjali College of Engineering and Technology in Hyderabad. I graduate in 2028 and I'm looking for an AI/ML engineering internship.
 
 ## Recent work
 
